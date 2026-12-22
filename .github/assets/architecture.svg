@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="412" viewBox="0 0 888 412" role="img" aria-label="Architecture diagram. What connects: a fixin app or scan tool, a real OBD-II reader, and your browser. Front ends: reader emulation (ELM327 over Bluetooth LE, Wi-Fi or a serial port), a CAN responder (ISO-TP on a real CAN bus), and the control page (ignition, faults, request log). The car: the protocol layer (OBD-II modes and PIDs, trouble codes) feeds a car model (engine physics, faults, trouble-code lifecycle), which loads a car profile (built in, or recorded from a real car, read-only).">
+<defs><style>
+ .flow{stroke-dasharray:4 5;animation:fl 1.4s linear infinite} @keyframes fl{to{stroke-dashoffset:-9}}
+ @media (prefers-reduced-motion: reduce){.flow{animation:none}}
+</style></defs>
+<rect width="888" height="412" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="411" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="40" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">HOW THE SIMULATOR FITS TOGETHER</text>
+ <rect x="600.7" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="610.7" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">THE CAR</text>
+ <rect x="307.3" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="317.3" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">FRONT ENDS</text>
+ <rect x="14.0" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="24.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">WHAT CONNECTS</text>
+ <rect x="24.0" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="122.0" fill="#1C298D" font-size="15" font-weight="700">fixin or a scan tool</text>
+ <text x="38.0" y="142.0" fill="#4A4F6A" font-size="12.5">on a phone or a computer</text>
+ <rect x="24.0" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="216.0" fill="#1C298D" font-size="15" font-weight="700">A real OBD-II reader</text>
+ <text x="38.0" y="236.0" fill="#4A4F6A" font-size="12.5">plugged into a socket on the desk</text>
+ <rect x="24.0" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Your browser</text>
+ <text x="38.0" y="330.0" fill="#4A4F6A" font-size="12.5">the control page</text>
+ <rect x="317.3" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Reader emulation</text>
+ <text x="331.3" y="142.0" fill="#4A4F6A" font-size="12.5">ELM327 over Bluetooth LE, Wi-Fi or</text>
+ <text x="331.3" y="158.0" fill="#4A4F6A" font-size="12.5">a serial port</text>
+ <rect x="317.3" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="216.0" fill="#1C298D" font-size="15" font-weight="700">CAN responder</text>
+ <text x="331.3" y="236.0" fill="#4A4F6A" font-size="12.5">ISO-TP on a real CAN bus, via a</text>
+ <text x="331.3" y="252.0" fill="#4A4F6A" font-size="12.5">Raspberry Pi</text>
+ <rect x="317.3" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Control page</text>
+ <text x="331.3" y="330.0" fill="#4A4F6A" font-size="12.5">ignition, speed, faults, request</text>
+ <text x="331.3" y="346.0" fill="#4A4F6A" font-size="12.5">log</text>
+ <rect x="610.7" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Protocol layer</text>
+ <text x="624.7" y="142.0" fill="#4A4F6A" font-size="12.5">OBD-II modes and PIDs, trouble</text>
+ <text x="624.7" y="158.0" fill="#4A4F6A" font-size="12.5">codes</text>
+ <rect x="610.7" y="192.0" width="253.3" height="72" rx="12" fill="#3E48DA"/>
+ <text x="624.7" y="216.0" fill="#FFFFFF" font-size="15" font-weight="700">Car model</text>
+ <text x="624.7" y="236.0" fill="#DCE0FF" font-size="12.5">engine physics, faults,</text>
+ <text x="624.7" y="252.0" fill="#DCE0FF" font-size="12.5">trouble-code lifecycle</text>
+ <rect x="610.7" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Car profile</text>
+ <text x="624.7" y="330.0" fill="#4A4F6A" font-size="12.5">built in, or recorded from a real</text>
+ <text x="624.7" y="346.0" fill="#4A4F6A" font-size="12.5">car</text>
+ <path class="flow" d="M279.3 134.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M279.3 228.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M279.3 322.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 317.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 134.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 228.0H589.7V134.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M737.3 172.0V188.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M732.3 183.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M737.3 284.0V268.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M732.3 273.0l5 -5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 322.0H598.2V228.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="24" y="394" fill="#6E6987" font-size="12">Everything runs locally: no server, no cloud.</text>
+</g>
+</svg>
